@@ -1,4 +1,4 @@
-# Byte-compiled / optimized / DLL files
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
@@ -7,6 +7,8 @@ __pycache__/
 venv/
 env/
 .venv/
+
+# Secrets
 .env
 
 # IDE
@@ -15,27 +17,24 @@ env/
 *.swp
 *.swo
 
-# Jupyter Notebook checkpoints
+# Jupyter
 .ipynb_checkpoints/
 
-# Distribution / packaging
+# Build output
 build/
 dist/
 *.egg-info/
 
-# Data files (working copies)
+# Data (keep backups)
 data/*.csv
-outputs/*.html
-outputs/*.csv
-outputs/*.json
-
-# BUT keep backup folder (in case Snowflake access is lost)
 !data/backup/
-
-# Keep raw shapefiles but ignore large generated files
 data/raw/*.xml
+outputs/
 
-# OS files
+# Node
+node_modules/
+
+# OS
 .DS_Store
 Thumbs.db
 
@@ -45,9 +44,3 @@ Thumbs.db
 # Claude Code
 .claude/
 CLAUDE.md
-
-# Node.js dependencies
-node_modules/
-package-lock.json
-dist/
-node_modules/
