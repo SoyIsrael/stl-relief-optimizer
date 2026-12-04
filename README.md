@@ -104,14 +104,3 @@ Greedy max-coverage optimization:
 
 Result: Population coverage % and list of selected distribution centers.
 
-## Project Status
-
-✅ Full data coverage: 314 City + 748 County = 1,062 block groups
-✅ Complete API endpoints
-✅ Interactive React web app with mobile support
-✅ Responsive sidebar with mobile drawer
-✅ Real-time optimization
-
-## License
-
-Internal project - St. Louis disaster relief optimization.
